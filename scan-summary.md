@@ -7,13 +7,13 @@ I researched the common purposes of these services to understand why they are us
 
  Port  Service Purpos|
 
- 22 - SSH- Allows secure remote access to a system
- 53 - DNS - Helps translate domain names into IP addresses 
- 80 - HTTP - Used to access web pages and device web interfaces
- 443 - HTTPS -Provides encrypted web communication
- 554 - RTSP - Commonly used for video streaming
- 8000 - Hikvision IPCam service - Identified by Nmap as a camera control service
- 9010- Unidentified - Nmap reported an uncertain service identification
+ 22 - SSH- Allows secure remote access to a system |
+ 53 - DNS - Helps translate domain names into IP addresses |
+ 80 - HTTP - Used to access web pages and device web interfaces |
+ 443 - HTTPS -Provides encrypted web communication |
+ 554 - RTSP - Commonly used for video streaming |
+ 8000 - Hikvision IPCam service - Identified by Nmap as a camera control service |
+ 9010- Unidentified - Nmap reported an uncertain service identification |
 
 ## My Observations
 
