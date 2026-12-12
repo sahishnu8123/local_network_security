@@ -1,27 +1,45 @@
 
-# Service Research
+# Local Network Scan Summary
 
-During the network scan, I found different open ports on the router, other connected devices and my own scanning machine
+## Objective
 
-I researched the common purposes of these services to understand why they are used.
+To discover active devices on my local network and identify their open ports using Nmap
 
- Port  Service Purpos|
+## Tools Used
 
- 22 - SSH- Allows secure remote access to a system |
- 53 - DNS - Helps translate domain names into IP addresses |
- 80 - HTTP - Used to access web pages and device web interfaces |
- 443 - HTTPS -Provides encrypted web communication |
- 554 - RTSP - Commonly used for video streaming |
- 8000 - Hikvision IPCam service - Identified by Nmap as a camera control service |
- 9010- Unidentified - Nmap reported an uncertain service identification |
+- Kali Linux
+- Nmap
+- Wireshark
 
-## My Observations
+## Scanning Method
 
-The router had web and DNS-related ports open
+First, I identified my local network range and performed a host discovery scan
 
-Another discovered device exposed web, RTSP and camera-related services. Nmap identified it as a possible Hikvision NVR or camera
+After identifying active devices, I performed a TCP SYN scan to check their port states
 
-Port 22 was found open on my Kali scanning machine
+I also used Nmap service detection to identify services running on selected ports
 
-Port 9010 could not be identified with confidence
+## Results
+
+The initial network discovery identified 7 active hosts
+
+The TCP SYN scan identified 6 active hosts during the subsequent scan
+
+### Observed Open Ports
+
+| Device | Open Ports | Identified Services |
+
+| Router | 53, 80, 443 | DNS, HTTP, HTTPS |
+| Device 02 | 80, 554, 8000, 9010 | HTTP, RTSP, device service, unidentified |
+| Scanning machine | 22 | SSH |
+
+Other discovered devices had closed or filtered TCP ports
+
+## Observations
+
+- Multiple devices were discovered on the network
+- Different devices exposed different services
+- Some ports were filtered or closed
+- Wireshark was used to observe TCP SYN, SYN-ACK and RST packets
+
 
