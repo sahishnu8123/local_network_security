@@ -1,5 +1,5 @@
 
-# Local Network Security Audit
+# Local Network Security
 
 ## About the Project
 
